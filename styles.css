@@ -37,6 +37,11 @@ details.drop summary::-webkit-details-marker{display:none}
 details[open] .plus::after{transform:translate(-50%,-50%)}
 .dropbody{padding:0 16px 18px}
 .dropbody p{margin:0 0 14px}
+.school-form{display:flex;flex-direction:column;gap:6px}
+.school-form label{font-size:14px;font-weight:600}
+.school-form input[type=email]{font:inherit;padding:10px 12px;border:1.5px solid var(--ink);border-radius:12px;background:#fff}
+.school-form .btn{align-self:flex-start;margin-top:6px;border:0;cursor:pointer;font:inherit;font-weight:600}
+.school-form .small{margin:4px 0 0}
 .card.pink .sub{color:var(--ink)}
 .card.dark{background:var(--green);color:var(--ground)}
 .card.dark .sub{color:#D9F0E1}

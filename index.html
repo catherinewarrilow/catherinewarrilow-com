@@ -12,7 +12,7 @@
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/styles.css?v=14">
+<link rel="stylesheet" href="/styles.css?v=15">
 </head>
 <body>
 <main class="page"><header class="hero"><div class="logo-hero"><svg class="logo-mark" role="img" aria-label="CW logo with hanger, heart, price tag and book icons" viewBox="0 0 220 180" ><g><clipPath id="cwT"><rect x="0" y="0" width="130" height="60"/></clipPath><clipPath id="cwB"><rect x="0" y="60" width="130" height="60"/></clipPath><path d="M102.18 98.18 A54 54 0 1 1 102.18 21.82 L83.80 40.20 A28 28 0 1 0 83.80 79.80 Z" fill="currentColor" clip-path="url(#cwT)"/><g clip-path="url(#cwB)"><path d="M100.77 96.77 A52 52 0 1 1 100.77 23.23" fill="none" stroke="currentColor" stroke-width="4"/><path d="M95.82 91.82 A45 45 0 1 1 95.82 28.18" fill="none" stroke="currentColor" stroke-width="4"/><path d="M90.87 86.87 A38 38 0 1 1 90.87 33.13" fill="none" stroke="currentColor" stroke-width="4"/><path d="M85.92 81.92 A31 31 0 1 1 85.92 38.08" fill="none" stroke="currentColor" stroke-width="4"/></g></g><g transform="translate(98 0)"><path d="M8 8 V83.0 A31.0 31.0 0 0 0 70 83.0 V8 H48 V83.0 A9.0 9.0 0 0 1 30 83.0 V8 Z" fill="currentColor"/><path d="M50 8 V83 A29 29 0 0 0 108 83 V8" fill="none" stroke="currentColor" stroke-width="4"/><path d="M57 8 V83 A22 22 0 0 0 101 83 V8" fill="none" stroke="currentColor" stroke-width="4"/><path d="M64 8 V83 A15 15 0 0 0 94 83 V8" fill="none" stroke="currentColor" stroke-width="4"/></g><g transform="translate(18 140)"><g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M11 7 a4 4 0 1 1 4 4 V17"/><path d="M15 17 L2 26 H28 Z"/></g></g><g transform="translate(72 140)"><g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 27 C4 19 1 13 4 8 C7 3 13 4 15 9 C17 4 23 3 26 8 C29 13 26 19 15 27 Z"/></g></g><g transform="translate(126 140)"><g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M1 16 L8 8 H29 V24 H8 Z"/></g><circle cx="9" cy="16" r="2.2" fill="currentColor"/></g><g transform="translate(180 140)"><g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 9 C11 6 6 6 2 7 V25 C6 24 11 24 15 27 C19 24 24 24 28 25 V7 C24 6 19 6 15 9 Z M15 9 V27"/></g></g></svg></div>
@@ -38,7 +38,13 @@
 <summary><span class="ic" style="background:#FFF3C4"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9l9-5 9 5-9 5z"/><path d="M7 11.5V16c2.5 2 7.5 2 10 0v-4.5M21 9v5"/></svg></span>
 <span class="tx"><span class="ti">Solve school chaos</span><span class="sub">Never miss an inset day again</span></span><span class="plus" aria-hidden="true"></span></summary>
 <div class="dropbody"><p>Sick of missing dinner money reminders or non-uniform days? Get the prompt to connect your school newsletter and reminder system to your calendar and (hopefully) never miss a carol concert or inset day again.</p>
-<a class="btn" href="mailto:camwarrilow@gmail.com?subject=help%20me%20solve%20school%20chaos">Get the prompt</a></div>
+<form class="school-form" action="https://script.google.com/macros/s/AKfycbwYysWP2WKDkJMjYH7svFsLx8tChsamZA3DAHOgfpd01hm5_RW0g6r_zeiJKTFtLBGU/exec" method="post">
+<input type="hidden" name="type" value="question"><input type="hidden" name="subject" value="help me solve school chaos"><input type="hidden" name="question" value="help me solve school chaos">
+<label for="se">Your email</label><input id="se" name="email" type="email" required autocomplete="email" maxlength="200">
+<input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+<button class="btn" type="submit">Get the prompt</button>
+<p class="small" role="status" aria-live="polite"></p>
+</form></div>
 </details><a class="card " href="/vision-boards">
 <span class="ic" style="background:#FBD9E5"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 15l3-3 2 2 3-4"/></svg></span>
 <span class="tx"><span class="ti">Vision board workshops</span><span class="sub">In person, Oxfordshire only</span></span><svg class="arr" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
@@ -105,6 +111,13 @@ f.addEventListener('submit',async ev=>{ev.preventDefault();const q=document.getE
 const s=f.querySelector('button[type=submit]');s.disabled=true;s.textContent='Sending\u2026';
 try{await fetch(f.action,{method:'POST',mode:'no-cors',body:new URLSearchParams(new FormData(f))});f.reset();m.textContent='Sent. I\u2019ll read it soon x';s.textContent='Sent';}
 catch(e){s.disabled=false;s.textContent='Send it';m.textContent='That didn\u2019t send. Please email camwarrilow@gmail.com instead.';}});}
+</script>
+<script>
+document.querySelectorAll('.school-form').forEach(f=>f.addEventListener('submit',async ev=>{ev.preventDefault();const m=f.querySelector('.small'),b=f.querySelector('button'),e=f.querySelector('input[type=email]');
+if(!e.value.includes('@')){m.textContent='Pop your email in first.';e.focus();return;}
+b.disabled=true;b.textContent='Sending…';
+try{await fetch(f.action,{method:'POST',mode:'no-cors',body:new URLSearchParams(new FormData(f))});f.reset();b.textContent='Sent';m.textContent='Got it. I’ll email you the prompt x';}
+catch(_){b.disabled=false;b.textContent='Get the prompt';m.textContent='That didn’t send. Email camwarrilow@gmail.com instead.';}}));
 </script>
 <footer>&copy; 2026 Catherine Warrilow &middot; Abingdon, Oxfordshire</footer>
 </main>
