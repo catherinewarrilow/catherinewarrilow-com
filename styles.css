@@ -96,6 +96,29 @@ details[open] .plus::after{transform:translate(-50%,-50%)}
 .frame .no{position:absolute;bottom:-19px;left:4px;font:600 10px/1 "Instrument Sans",sans-serif;color:#E8B04A;letter-spacing:1px}
 @keyframes roll{to{transform:translateX(-50%)}}
 @media (prefers-reduced-motion:reduce){.track{animation:none}.strip{overflow-x:auto}}
+.sbvid{display:block;width:100%;max-width:340px;margin:4px auto 8px;border-radius:18px;border:1.5px solid var(--ink);background:#000;aspect-ratio:9/16}
+.shots{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 12px;margin:14px 0 4px}
+.shots figure{flex:0 0 86%;margin:0;scroll-snap-align:start}
+.shots img{width:100%;height:auto;border-radius:12px;border:1.5px solid var(--ink);display:block}
+.shots figcaption{font-size:14px;color:var(--mid);margin-top:6px}
+.helps{display:grid;gap:10px}
+.help{background:var(--card);border:1.5px solid var(--ink);border-radius:18px;padding:14px 16px}
+.help .ti{font:400 19px/1.2 "Young Serif",Georgia,serif;margin:0 0 4px}
+.help p{margin:0}
+.sbgate [hidden]{display:none!important}
+.sbgate form{display:flex;flex-direction:column;gap:6px}
+.sbgate label{font-size:14px;font-weight:600}
+.sbgate input[type=email]{font:inherit;padding:10px 12px;border:1.5px solid var(--ink);border-radius:12px;background:#fff}
+.sbgate .tick{display:flex;gap:10px;align-items:flex-start;font-weight:400;margin:4px 0}
+.sbgate .tick input{width:20px;height:20px;margin:2px 0 0;accent-color:var(--green);flex:none}
+.sbgate .btn{align-self:flex-start;border:0;cursor:pointer;font:inherit;font-weight:600}
+.sbgate .err{color:#b3261e;font-size:14px;margin:0;min-height:0}
+.steps{padding-left:20px;margin:6px 0 12px}.steps li{margin:4px 0}
+.btnrow{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+.btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+button.btn{border:0;cursor:pointer;font:inherit;font-weight:600}
+.prompt{white-space:pre-wrap;overflow-wrap:anywhere;font:13px/1.5 ui-monospace,Menlo,Consolas,monospace;background:#fff;border:1.5px solid var(--ink);border-radius:12px;padding:12px;max-height:340px;overflow:auto;margin:6px 0 0}
+.sbp .notify{margin-top:14px}
 
 .back{margin-top:14px;font-weight:600;text-decoration:none;align-self:flex-start;padding:10px 0}
 h2.label{font-size:14px}
